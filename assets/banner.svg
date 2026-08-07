@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Zeraphim theme for Zed">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060a13"/><stop offset="55%" stop-color="#0b1a24"/><stop offset="100%" stop-color="#0b3434"/></linearGradient>
+<linearGradient id="wm" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7fe9d6"/><stop offset="100%" stop-color="#4dcab6"/></linearGradient>
+<radialGradient id="glow" cx="0.78" cy="0.28" r="0.55"><stop offset="0%" stop-color="#7fe9d6" stop-opacity="0.22"/><stop offset="100%" stop-color="#7fe9d6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="440" fill="url(#bg)"/>
+<rect width="1280" height="440" fill="url(#glow)"/>
+<line x1="840" y1="0" x2="1160" y2="440" stroke="#7fe9d6" stroke-opacity="0.3" stroke-width="1.5"/>
+<line x1="960" y1="0" x2="1280" y2="440" stroke="#7fe9d6" stroke-opacity="0.2" stroke-width="1.5"/>
+<line x1="1080" y1="0" x2="1280" y2="330" stroke="#7fe9d6" stroke-opacity="0.13" stroke-width="1.5"/>
+<line x1="740" y1="440" x2="1060" y2="0" stroke="#7fe9d6" stroke-opacity="0.16" stroke-width="1.5"/>
+<line x1="620" y1="440" x2="900" y2="0" stroke="#7fe9d6" stroke-opacity="0.09" stroke-width="1.5"/>
+<g transform="translate(96,150)">
+<text x="0" y="0" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="6" fill="url(#wm)">ZERAPHIM</text>
+<text x="4" y="46" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="500" fill="#a9bbbd">A turquoise &amp; teal theme for Zed &#183; light and dark</text>
+</g>
+<rect x="96" y="256" width="40" height="40" rx="10" fill="#7fe9d6"/>
+<rect x="148" y="256" width="40" height="40" rx="10" fill="#4dcab6"/>
+<rect x="200" y="256" width="40" height="40" rx="10" fill="#158080"/>
+<rect x="252" y="256" width="40" height="40" rx="10" fill="#5fb8d4"/>
+<rect x="304" y="256" width="40" height="40" rx="10" fill="#c4b5fd"/>
+<rect x="356" y="256" width="40" height="40" rx="10" fill="#fbbf24"/>
+<rect x="408" y="256" width="40" height="40" rx="10" fill="#f0a06a"/>
+<rect x="460" y="256" width="40" height="40" rx="10" fill="#e2707a"/>
+<rect x="512" y="256" width="40" height="40" rx="10" fill="#2fbf94"/>
+<text x="96" y="342" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#7f9397">zeraphim-theme &#183; MIT &#183; github.com/Zeraphim/zed-theme</text>
+</svg>

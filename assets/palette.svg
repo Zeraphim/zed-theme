@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="1300" viewBox="0 0 1152 1300" role="img" aria-label="Zeraphim colour palette">
+<rect width="1152" height="1300" fill="#060a13"/>
+<rect x="32" y="32" width="1088" height="606" rx="18" fill="#0d1420" stroke="#263742"/>
+<text x="66" y="82" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#edf7f7">Zeraphim Dark</text>
+<text x="66" y="128" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#7f9397">EDITOR &amp; UI</text>
+<rect x="66" y="152" width="34" height="34" rx="9" fill="#060a13ff" stroke="#263742"/>
+<text x="112" y="167" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Background</text>
+<text x="112" y="183" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#060A13</text>
+<rect x="66" y="210" width="34" height="34" rx="9" fill="#0d1420ff" stroke="#263742"/>
+<text x="112" y="225" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Surface</text>
+<text x="112" y="241" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#0D1420</text>
+<rect x="66" y="268" width="34" height="34" rx="9" fill="#121c29ff" stroke="#263742"/>
+<text x="112" y="283" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">App chrome</text>
+<text x="112" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#121C29</text>
+<rect x="66" y="326" width="34" height="34" rx="9" fill="#263742ff" stroke="#263742"/>
+<text x="112" y="341" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Border</text>
+<text x="112" y="357" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#263742</text>
+<rect x="66" y="384" width="34" height="34" rx="9" fill="#edf7f7ff" stroke="#263742"/>
+<text x="112" y="399" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Text</text>
+<text x="112" y="415" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#EDF7F7</text>
+<rect x="66" y="442" width="34" height="34" rx="9" fill="#a9bbbdff" stroke="#263742"/>
+<text x="112" y="457" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Muted</text>
+<text x="112" y="473" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#A9BBBD</text>
+<rect x="66" y="500" width="34" height="34" rx="9" fill="#7fe9d6ff" stroke="#263742"/>
+<text x="112" y="515" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Accent</text>
+<text x="112" y="531" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#7FE9D6</text>
+<rect x="66" y="558" width="34" height="34" rx="9" fill="#46616aff" stroke="#263742"/>
+<text x="112" y="573" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Line number</text>
+<text x="112" y="589" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#46616A</text>
+<text x="332" y="128" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#7f9397">SYNTAX</text>
+<rect x="332" y="152" width="34" height="34" rx="9" fill="#c4b5fdff" stroke="#263742"/>
+<text x="378" y="167" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Keyword</text>
+<text x="378" y="183" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#C4B5FD</text>
+<rect x="332" y="210" width="34" height="34" rx="9" fill="#7fe9d6ff" stroke="#263742"/>
+<text x="378" y="225" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Function</text>
+<text x="378" y="241" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#7FE9D6</text>
+<rect x="332" y="268" width="34" height="34" rx="9" fill="#5fb8d4ff" stroke="#263742"/>
+<text x="378" y="283" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Type</text>
+<text x="378" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#5FB8D4</text>
+<rect x="332" y="326" width="34" height="34" rx="9" fill="#2fbf94ff" stroke="#263742"/>
+<text x="378" y="341" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">String</text>
+<text x="378" y="357" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#2FBF94</text>
+<rect x="332" y="384" width="34" height="34" rx="9" fill="#fbbf24ff" stroke="#263742"/>
+<text x="378" y="399" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Number</text>
+<text x="378" y="415" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#FBBF24</text>
+<rect x="332" y="442" width="34" height="34" rx="9" fill="#a8d8e8ff" stroke="#263742"/>
+<text x="378" y="457" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Property</text>
+<text x="378" y="473" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#A8D8E8</text>
+<rect x="332" y="500" width="34" height="34" rx="9" fill="#7f9397ff" stroke="#263742"/>
+<text x="378" y="515" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Comment</text>
+<text x="378" y="531" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#7F9397</text>
+<rect x="332" y="558" width="34" height="34" rx="9" fill="#4dcab6ff" stroke="#263742"/>
+<text x="378" y="573" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Operator</text>
+<text x="378" y="589" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#4DCAB6</text>
+<text x="598" y="128" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#7f9397">STATUS</text>
+<rect x="598" y="152" width="34" height="34" rx="9" fill="#e2707aff" stroke="#263742"/>
+<text x="644" y="167" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Error</text>
+<text x="644" y="183" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#E2707A</text>
+<rect x="598" y="210" width="34" height="34" rx="9" fill="#fbbf24ff" stroke="#263742"/>
+<text x="644" y="225" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Warning</text>
+<text x="644" y="241" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#FBBF24</text>
+<rect x="598" y="268" width="34" height="34" rx="9" fill="#5fb8d4ff" stroke="#263742"/>
+<text x="644" y="283" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Info</text>
+<text x="644" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#5FB8D4</text>
+<rect x="598" y="326" width="34" height="34" rx="9" fill="#2fbf94ff" stroke="#263742"/>
+<text x="644" y="341" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Success</text>
+<text x="644" y="357" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#2FBF94</text>
+<rect x="598" y="384" width="34" height="34" rx="9" fill="#2fbf94ff" stroke="#263742"/>
+<text x="644" y="399" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Created</text>
+<text x="644" y="415" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#2FBF94</text>
+<rect x="598" y="442" width="34" height="34" rx="9" fill="#fbbf24ff" stroke="#263742"/>
+<text x="644" y="457" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Modified</text>
+<text x="644" y="473" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#FBBF24</text>
+<rect x="598" y="500" width="34" height="34" rx="9" fill="#e2707aff" stroke="#263742"/>
+<text x="644" y="515" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Deleted</text>
+<text x="644" y="531" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#E2707A</text>
+<rect x="598" y="558" width="34" height="34" rx="9" fill="#5fb8d4ff" stroke="#263742"/>
+<text x="644" y="573" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Hint</text>
+<text x="644" y="589" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#5FB8D4</text>
+<text x="864" y="128" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#7f9397">TERMINAL ANSI</text>
+<rect x="864" y="152" width="34" height="34" rx="9" fill="#0d1420ff" stroke="#263742"/>
+<text x="910" y="167" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Black</text>
+<text x="910" y="183" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#0D1420</text>
+<rect x="864" y="210" width="34" height="34" rx="9" fill="#e2707aff" stroke="#263742"/>
+<text x="910" y="225" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Red</text>
+<text x="910" y="241" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#E2707A</text>
+<rect x="864" y="268" width="34" height="34" rx="9" fill="#2fbf94ff" stroke="#263742"/>
+<text x="910" y="283" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Green</text>
+<text x="910" y="299" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#2FBF94</text>
+<rect x="864" y="326" width="34" height="34" rx="9" fill="#fbbf24ff" stroke="#263742"/>
+<text x="910" y="341" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Yellow</text>
+<text x="910" y="357" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#FBBF24</text>
+<rect x="864" y="384" width="34" height="34" rx="9" fill="#5fb8d4ff" stroke="#263742"/>
+<text x="910" y="399" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Blue</text>
+<text x="910" y="415" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#5FB8D4</text>
+<rect x="864" y="442" width="34" height="34" rx="9" fill="#c4b5fdff" stroke="#263742"/>
+<text x="910" y="457" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Magenta</text>
+<text x="910" y="473" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#C4B5FD</text>
+<rect x="864" y="500" width="34" height="34" rx="9" fill="#7fe9d6ff" stroke="#263742"/>
+<text x="910" y="515" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">Cyan</text>
+<text x="910" y="531" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#7FE9D6</text>
+<rect x="864" y="558" width="34" height="34" rx="9" fill="#a9bbbdff" stroke="#263742"/>
+<text x="910" y="573" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#edf7f7">White</text>
+<text x="910" y="589" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7f9397">#A9BBBD</text>
+<rect x="32" y="662" width="1088" height="606" rx="18" fill="#f4f8f7" stroke="#cedcdb"/>
+<text x="66" y="712" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#0a1220">Zeraphim Light</text>
+<text x="66" y="758" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#647579">EDITOR &amp; UI</text>
+<rect x="66" y="782" width="34" height="34" rx="9" fill="#ffffffff" stroke="#cedcdb"/>
+<text x="112" y="797" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Background</text>
+<text x="112" y="813" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#FFFFFF</text>
+<rect x="66" y="840" width="34" height="34" rx="9" fill="#eaf3f3ff" stroke="#cedcdb"/>
+<text x="112" y="855" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Surface</text>
+<text x="112" y="871" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#EAF3F3</text>
+<rect x="66" y="898" width="34" height="34" rx="9" fill="#e6efeeff" stroke="#cedcdb"/>
+<text x="112" y="913" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">App chrome</text>
+<text x="112" y="929" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#E6EFEE</text>
+<rect x="66" y="956" width="34" height="34" rx="9" fill="#cedcdbff" stroke="#cedcdb"/>
+<text x="112" y="971" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Border</text>
+<text x="112" y="987" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#CEDCDB</text>
+<rect x="66" y="1014" width="34" height="34" rx="9" fill="#0a1220ff" stroke="#cedcdb"/>
+<text x="112" y="1029" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Text</text>
+<text x="112" y="1045" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#0A1220</text>
+<rect x="66" y="1072" width="34" height="34" rx="9" fill="#4d6064ff" stroke="#cedcdb"/>
+<text x="112" y="1087" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Muted</text>
+<text x="112" y="1103" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#4D6064</text>
+<rect x="66" y="1130" width="34" height="34" rx="9" fill="#027474ff" stroke="#cedcdb"/>
+<text x="112" y="1145" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Accent</text>
+<text x="112" y="1161" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#027474</text>
+<rect x="66" y="1188" width="34" height="34" rx="9" fill="#7d9094ff" stroke="#cedcdb"/>
+<text x="112" y="1203" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Line number</text>
+<text x="112" y="1219" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#7D9094</text>
+<text x="332" y="758" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#647579">SYNTAX</text>
+<rect x="332" y="782" width="34" height="34" rx="9" fill="#5b21b6ff" stroke="#cedcdb"/>
+<text x="378" y="797" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Keyword</text>
+<text x="378" y="813" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#5B21B6</text>
+<rect x="332" y="840" width="34" height="34" rx="9" fill="#027474ff" stroke="#cedcdb"/>
+<text x="378" y="855" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Function</text>
+<text x="378" y="871" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#027474</text>
+<rect x="332" y="898" width="34" height="34" rx="9" fill="#0f6d8aff" stroke="#cedcdb"/>
+<text x="378" y="913" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Type</text>
+<text x="378" y="929" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#0F6D8A</text>
+<rect x="332" y="956" width="34" height="34" rx="9" fill="#168665ff" stroke="#cedcdb"/>
+<text x="378" y="971" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">String</text>
+<text x="378" y="987" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#168665</text>
+<rect x="332" y="1014" width="34" height="34" rx="9" fill="#8f6410ff" stroke="#cedcdb"/>
+<text x="378" y="1029" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Number</text>
+<text x="378" y="1045" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#8F6410</text>
+<rect x="332" y="1072" width="34" height="34" rx="9" fill="#2c8aa6ff" stroke="#cedcdb"/>
+<text x="378" y="1087" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Property</text>
+<text x="378" y="1103" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#2C8AA6</text>
+<rect x="332" y="1130" width="34" height="34" rx="9" fill="#647579ff" stroke="#cedcdb"/>
+<text x="378" y="1145" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Comment</text>
+<text x="378" y="1161" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#647579</text>
+<rect x="332" y="1188" width="34" height="34" rx="9" fill="#158080ff" stroke="#cedcdb"/>
+<text x="378" y="1203" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Operator</text>
+<text x="378" y="1219" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#158080</text>
+<text x="598" y="758" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#647579">STATUS</text>
+<rect x="598" y="782" width="34" height="34" rx="9" fill="#c94f55ff" stroke="#cedcdb"/>
+<text x="644" y="797" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Error</text>
+<text x="644" y="813" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#C94F55</text>
+<rect x="598" y="840" width="34" height="34" rx="9" fill="#8f6410ff" stroke="#cedcdb"/>
+<text x="644" y="855" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Warning</text>
+<text x="644" y="871" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#8F6410</text>
+<rect x="598" y="898" width="34" height="34" rx="9" fill="#0f6d8aff" stroke="#cedcdb"/>
+<text x="644" y="913" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Info</text>
+<text x="644" y="929" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#0F6D8A</text>
+<rect x="598" y="956" width="34" height="34" rx="9" fill="#168665ff" stroke="#cedcdb"/>
+<text x="644" y="971" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Success</text>
+<text x="644" y="987" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#168665</text>
+<rect x="598" y="1014" width="34" height="34" rx="9" fill="#168665ff" stroke="#cedcdb"/>
+<text x="644" y="1029" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Created</text>
+<text x="644" y="1045" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#168665</text>
+<rect x="598" y="1072" width="34" height="34" rx="9" fill="#8f6410ff" stroke="#cedcdb"/>
+<text x="644" y="1087" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Modified</text>
+<text x="644" y="1103" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#8F6410</text>
+<rect x="598" y="1130" width="34" height="34" rx="9" fill="#c94f55ff" stroke="#cedcdb"/>
+<text x="644" y="1145" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Deleted</text>
+<text x="644" y="1161" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#C94F55</text>
+<rect x="598" y="1188" width="34" height="34" rx="9" fill="#0f6d8aff" stroke="#cedcdb"/>
+<text x="644" y="1203" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Hint</text>
+<text x="644" y="1219" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#0F6D8A</text>
+<text x="864" y="758" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#647579">TERMINAL ANSI</text>
+<rect x="864" y="782" width="34" height="34" rx="9" fill="#0a1220ff" stroke="#cedcdb"/>
+<text x="910" y="797" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Black</text>
+<text x="910" y="813" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#0A1220</text>
+<rect x="864" y="840" width="34" height="34" rx="9" fill="#c94f55ff" stroke="#cedcdb"/>
+<text x="910" y="855" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Red</text>
+<text x="910" y="871" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#C94F55</text>
+<rect x="864" y="898" width="34" height="34" rx="9" fill="#168665ff" stroke="#cedcdb"/>
+<text x="910" y="913" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Green</text>
+<text x="910" y="929" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#168665</text>
+<rect x="864" y="956" width="34" height="34" rx="9" fill="#8f6410ff" stroke="#cedcdb"/>
+<text x="910" y="971" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Yellow</text>
+<text x="910" y="987" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#8F6410</text>
+<rect x="864" y="1014" width="34" height="34" rx="9" fill="#0f6d8aff" stroke="#cedcdb"/>
+<text x="910" y="1029" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Blue</text>
+<text x="910" y="1045" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#0F6D8A</text>
+<rect x="864" y="1072" width="34" height="34" rx="9" fill="#5b21b6ff" stroke="#cedcdb"/>
+<text x="910" y="1087" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Magenta</text>
+<text x="910" y="1103" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#5B21B6</text>
+<rect x="864" y="1130" width="34" height="34" rx="9" fill="#027474ff" stroke="#cedcdb"/>
+<text x="910" y="1145" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">Cyan</text>
+<text x="910" y="1161" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#027474</text>
+<rect x="864" y="1188" width="34" height="34" rx="9" fill="#4d6064ff" stroke="#cedcdb"/>
+<text x="910" y="1203" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0a1220">White</text>
+<text x="910" y="1219" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#647579">#4D6064</text>
+</svg>
