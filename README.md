@@ -101,6 +101,67 @@ The terminal's white slots are deliberately inverted in the light theme —
 programs assume ANSI 15 is a legible foreground, and literal white vanishes on
 paper.
 
+## Shipping an update
+
+Zed publishes from a submodule pinned in
+[`zed-industries/extensions`](https://github.com/zed-industries/extensions), so an
+update is two commits in two repos. The version in this repo's `extension.toml`
+and the `version` in the registry's `extensions.toml` **must match exactly** —
+a mismatch is the standard CI failure on these PRs.
+
+Only bump for changes Zed users can actually see: `themes/zeraphim.json` or
+`extension.toml`. Zed's extension page and Extensions panel render nothing but
+`extension.toml` metadata — no README, no banner, no icon — so asset-only changes
+go live on `git push` here and need no release.
+
+**1. Bump and push this repo**
+
+```sh
+# edit version = "0.1.2" in extension.toml
+git commit -am "feat: bump to 0.1.2"
+git push
+```
+
+**2. Point the registry at the new commit**
+
+Fork [`zed-industries/extensions`](https://github.com/zed-industries/extensions) to
+a personal account — Zed staff ask for this, since they can't push fixes to
+org-owned forks.
+
+```sh
+git clone https://github.com/zed-industries/extensions
+cd extensions
+git remote add fork https://github.com/<you>/extensions.git
+
+git checkout -b update-zeraphim-theme-0.1.2
+
+# --init is required on a fresh clone; --remote alone fails with
+# "Submodule path not initialized". It clones only this submodule.
+git submodule update --init extensions/zeraphim-theme
+git submodule update --remote extensions/zeraphim-theme
+
+# expect the new SHA with no leading - or +
+git submodule status extensions/zeraphim-theme
+```
+
+Set the matching version in the top-level `extensions.toml`:
+
+```toml
+[zeraphim-theme]
+submodule = "extensions/zeraphim-theme"
+version = "0.1.2"
+```
+
+```sh
+pnpm install && pnpm sort-extensions
+git commit -am "Update zeraphim-theme to v0.1.2"
+git push -u fork update-zeraphim-theme-0.1.2
+```
+
+Open the PR against `zed-industries/extensions` `main`. Sorting only matters when
+adding a new entry, so it's safe to skip `sort-extensions` on a version-only change
+if pnpm is unavailable. Once merged, Zed packages and publishes automatically.
+
 ## Contributing
 
 Something looks off? [Open an issue](https://github.com/Zeraphim/zed-theme/issues).
