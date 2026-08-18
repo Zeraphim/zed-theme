@@ -1,4 +1,4 @@
-![Zeraphim theme for Zed](assets/banner.svg)
+![Zeraphim theme for Zed](assets/banner.png)
 
 [![License](https://img.shields.io/github/license/Zeraphim/zed-theme?colorA=0a0a0a&colorB=7fe9d6&style=for-the-badge)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/Zeraphim/zed-theme?colorA=0a0a0a&colorB=4dcab6&style=for-the-badge&logo=github)](https://github.com/Zeraphim/zed-theme/stargazers)

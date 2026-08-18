@@ -1,0 +1,20 @@
+[theme]
+name = "catppuccin"
+
+[theme.custom]
+accent = "#7fe9d6"
+panel_bg = "#0d1420"
+surface0 = "#121c29"
+surface1 = "#1a2430"
+surface_dim = "#060a13"
+overlay0 = "#46616a"
+overlay1 = "#7f9397"
+text = "#edf7f7"
+subtext0 = "#a9bbbd"
+mauve = "#c4b5fd"
+green = "#2fbf94"
+yellow = "#fbbf24"
+red = "#e2707a"
+blue = "#5fb8d4"
+teal = "#7fe9d6"
+peach = "#f0a06a"
